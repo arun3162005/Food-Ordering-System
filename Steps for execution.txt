@@ -1,0 +1,22 @@
+Save the file.
+
+Restart Apache and MySQL from XAMPP Control Panel.
+
+Open http://localhost/phpmyadmin
+.
+
+Make sure the database food_ordering exists.
+
+Import your .sql file if not already done.
+
+Try visiting your project again at:
+👉 http://localhost/food-ordering/
+http://localhost/food-ordering
+
+The admin’s login:
+
+Email: admin@example.com
+
+Password: admin123
+
+user:arun@food.com password:arun123
